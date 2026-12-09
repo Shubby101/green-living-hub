@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About & Contact | Green Living Hub</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F5F4E9] text-gray-800">
+
+    <!-- Navigation -->
+    <header class="bg-[#174C36] text-white">
+        <nav class="max-w7xl mx-auto px-6 py-5 flex justify-between item-center">
+            <h1 class="text-2xl font-bold">GreenLiving</h1>
+
+            <div class="hidden md:flex gap-6" >
+                <a href="index.html" class="hover:text-yellow-300 font-semibold">Home</a>
+                <a href="topics.html" class="hover:text-yellow-300 font-semibold">Topics</a>
+                <a href="guides.html" class="hover:text-yellow-300 font-semibold">Guides</a>
+                <a href="initiatives.html" class="hover:text-yellow-300 font-semibold">Initiatives</a>
+                <a href="contact.html" class="text-yellow-300 font-semibold">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="bg-[#E5EDDF] text-center px-6 py-16">
+        <h2 class="text-4xl font-bold text-[#174C36] mb-5">
+            About Green Living Hub
+        </h2>
+
+        <p class="max-w-3xl mx-auto text-gray-700 leading-relaxed">
+            Green Living Hub is an environmental awareness platform
+            created to educate people about sustainability and responsible
+            living. Our purpose is to encourage individuals and communities
+            to adopt habits that protect natural resources, reduce pollution
+            and create a healthier environment.
+        </p>
+    </section>
+
+    <!-- Mission and Vision -->
+    <main class="max-w-7xl mx-auto px-6 py-16">
+
+        <h2 class="text-3xl font-bold text-[#174C36] text-center mb-10">
+            Our Purpose
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <section class="bg-white rounded-xl shadow-md p-8">
+                <h3 class="text-2xl font-bold text-[#174C36] mb-4">
+                    Our Mission
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed">
+                    Our mission is to promote environmental awareness
+                    by providing useful information, practical guides
+                    and community activities that inspire people to
+                    make sustainable choices in their everyday lives.
+                </p>
+            </section>
+
+            <section class="bg-white rounded-xl shadow-md p-8">
+                <h3 class="text-2xl font-bold text-[#174C36] mb-4">
+                    Our Vision
+                </h3>
+
+                <p class="text-gray-600 leading-relaxed">
+                    Our vision is to build a cleaner, greener and more
+                    sustainable world where individuals and communities
+                    work together to protect the environment for
+                    future generations.
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Contact Form -->
+    <section class="bg-[#E5EDDF] px-6 py-16">
+
+        <div class="max-w-3xl mx-auto">
+
+            <h2 class="text-3xl font-bold text-[#174C36] text-center mb-4">
+                Get in Touch
+            </h2>
+
+            <p class="text-gray-700 text-center mb-10">
+                Have a question, suggestion or want to support our
+                initiatives? Send us a message.
+            </p>
+
+            <form action="#" method="post" class="bg-white rounded-xl shadow-md p-8">
+
+                <!-- Name -->
+                <div class="mb-5">
+                    <label for="name" class="block font-semibold mb-2">
+                        Full Name
+                    </label>
+
+                    <input type="text" id="name" name="name"
+                        placeholder="Enter your full name"
+                        required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-700">
+                </div>
+
+                <!-- Email -->
+                <div class="mb-5">
+                    <label for="email" class="block font-semibold mb-2">
+                        Email Address
+                    </label>
+
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email address"
+                        required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-700">
+                </div>
+
+                <!-- Subject -->
+                <div class="mb-5">
+                    <label for="subject" class="block font-semibold mb-2">
+                        Subject
+                    </label>
+
+                    <input type="text" id="subject" name="subject"
+                        placeholder="Enter message subject"
+                        required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-700">
+                </div>
+
+                <!-- Message -->
+                <div class="mb-6">
+                    <label for="message" class="block font-semibold mb-2">
+                        Your Message
+                    </label>
+
+                    <textarea id="message" name="message" rows="5"
+                        placeholder="Write your message here..."
+                        required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-700"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit"
+                    class="bg-[#174C36] text-white px-8 py-3 rounded-full hover:bg-[#246B4C] transition">
+                    Send Message
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#174C36] text-white text-center py-6">
+        <p>&copy; 2026 Green Living Hub. All Rights Reserved.</p>
+        <p class="text-gray-300 mt-2">
+            Promoting a cleaner and greener future.
+        </p>
+    </footer>
+
+</body>
+</html>
